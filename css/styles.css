@@ -1217,6 +1217,7 @@ section.ink .section-head p { color: rgba(242, 233, 216, 0.78); }
 }
 
 .price-block .price small { font-size: 0.35em; color: var(--warm-gray); }
+.price-block .price .was { font-size: 0.42em; font-weight: 400; color: var(--warm-gray); margin-right: 0.15em; vertical-align: middle; }
 
 .price-block .once { font-size: 14.5px; color: var(--ink-soft); }
 

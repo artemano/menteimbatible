@@ -2,7 +2,7 @@
   "use strict";
 
   /* ---- Checkout de Hotmart ----
-     Los botones llevan directo a la página de pago del curso ($47 USD).
+     Los botones llevan directo a la página de pago del curso ($37 USD en lanzamiento; normal $48,99).
      El link también está escrito en el HTML, así que funciona aunque este script no cargue. */
   var CHECKOUT_URL = "https://pay.hotmart.com/F107381026O";
 

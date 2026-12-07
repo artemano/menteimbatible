@@ -90,10 +90,10 @@
 (function () {
   "use strict";
 
-  /* Checkout del libro en Hotmart (prelanzamiento $14 con offDiscount=PRELANZAMIENTO; normal $29)
-     con el order bump del sistema (+$23).
+  /* Checkout del libro en Hotmart (lanzamiento $8,99; normal $13,99; precio fijado en el producto, sin cupón)
+     con el order bump del sistema (+$18,01 en lanzamiento, todo $27; +$22 después, todo $35,99).
      checkoutMode=10: se abre la página de pago completa de Hotmart (sin ventana emergente). */
-  var BOOK_CHECKOUT = "https://pay.hotmart.com/L107795089A?checkoutMode=10&offDiscount=PRELANZAMIENTO";
+  var BOOK_CHECKOUT = "https://pay.hotmart.com/L107795089A?checkoutMode=10";
 
   document.querySelectorAll("[data-checkout]").forEach(function (a) {
     a.setAttribute("href", BOOK_CHECKOUT);
