@@ -90,8 +90,8 @@
 (function () {
   "use strict";
 
-  /* Checkout del libro en Hotmart (lanzamiento $8,99; normal $13,99; precio fijado en el producto, sin cupón)
-     con el order bump del sistema (+$18,01 en lanzamiento, todo $27; +$22 después, todo $35,99).
+  /* Checkout del libro en Hotmart (lanzamiento hasta el 31 de enero de 2027: $8,99; desde el 1 de febrero: $13,99; precio fijado en el producto, sin cupón)
+     con el order bump del sistema (+$18,98 en lanzamiento, todo $27,97; +$23,98 después, todo $37,97).
      checkoutMode=10: se abre la página de pago completa de Hotmart (sin ventana emergente). */
   var BOOK_CHECKOUT = "https://pay.hotmart.com/L107795089A?checkoutMode=10";
 
