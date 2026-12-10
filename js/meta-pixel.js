@@ -17,6 +17,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+fbq('set', 'autoConfig', false, '1161222943165925'); // sin clics detectados automáticamente: los eventos son solo los de este archivo
 fbq('init', '1161222943165925');
 fbq('track', 'PageView');
 
